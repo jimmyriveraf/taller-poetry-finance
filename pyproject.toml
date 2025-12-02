@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "taller-poetry-finance"
+version = "0.1.0"
+description = ""
+authors = ["Sergio Castellanos <email@example.com>"]
+readme = "README.md"
+packages = [
+    { include = "taller_poetry_finance", from = "src" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+requests = "^2.0"
+
+[tool.poetry.group.dev.dependencies]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
